@@ -1,0 +1,20 @@
+{
+  "name": "alibabacloud_dysmsapi20170525",
+  "package": "alibabacloud-dysmsapi20170525",
+  "version": "1.0.0",
+  "title": "مكتبة alibabacloud_dysmsapi20170525 للغة APL",
+  "description": "مكتبة alibabacloud_dysmsapi20170525 للغة APL. كلمات عربية للغة APL تلف حزمة alibabacloud_dysmsapi20170525.",
+  "entry": "alibabacloud_dysmsapi20170525_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "alibabacloud-dysmsapi20170525"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "alibabacloud_dysmsapi20170525"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-alibabacloud_dysmsapi20170525"
+}
